@@ -1,3 +1,4 @@
+ifneq ($(TARGET_PROVIDES_LIBAR_PAL),true)
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
@@ -43,3 +44,4 @@ include $(CLEAR_VARS)
     liblog
 
 #include $(BUILD_EXECUTABLE)
+endif
